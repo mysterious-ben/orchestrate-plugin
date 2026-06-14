@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "orchestrate-plugin",
+  "description": "Headless plan-orchestration toolkit for Claude Code plus a generic safe-bash auto-approve hook.",
+  "owner": {
+    "name": "Yaroslav Kopotilov",
+    "email": "swz@tuta.io"
+  },
+  "plugins": [
+    {
+      "name": "orchestrate",
+      "source": "./plugins/orchestrate",
+      "description": "Autonomously execute an approved implementation plan via worker->auditor subagents (headless), with write-time plan validation.",
+      "category": "workflow"
+    },
+    {
+      "name": "safe-bash",
+      "source": "./plugins/safe-bash",
+      "description": "Auto-approve read-only Bash pipelines that the single-prefix permission engine would otherwise prompt on. Grant-only, fail-open.",
+      "category": "productivity"
+    }
+  ]
+}

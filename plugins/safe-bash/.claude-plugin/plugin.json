@@ -1,0 +1,15 @@
+{
+  "name": "safe-bash",
+  "version": "0.1.0",
+  "description": "Auto-approve Bash commands built only from read-only utilities (grep | sort | uniq, etc.) that the single-prefix permission engine would otherwise prompt on. Grant-only, fail-open, never denies.",
+  "author": {
+    "name": "Yaroslav Kopotilov",
+    "email": "swz@tuta.io"
+  },
+  "keywords": [
+    "permissions",
+    "bash",
+    "hooks",
+    "productivity"
+  ]
+}

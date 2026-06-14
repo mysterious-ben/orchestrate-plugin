@@ -1,0 +1,16 @@
+{
+  "name": "orchestrate",
+  "version": "0.1.0",
+  "description": "Autonomously execute an approved implementation plan via worker->auditor subagents (headless), then hand off for review. Ships a write-time plan-validation hook.",
+  "author": {
+    "name": "Yaroslav Kopotilov",
+    "email": "swz@tuta.io"
+  },
+  "keywords": [
+    "orchestration",
+    "workflow",
+    "subagents",
+    "planning",
+    "automation"
+  ]
+}
